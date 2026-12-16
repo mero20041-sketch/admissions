@@ -83,7 +83,8 @@ ul,ol,dl{margin:0;padding:0;list-style:none}
 .ar{font-family:'Noto Sans Arabic','Geeza Pro','Segoe UI',Tahoma,sans-serif;font-size:1.1em;line-height:1.6;display:inline-block;vertical-align:baseline}
 
 /* sections */
-.sec{padding:58px 0 8px}
+.sec{padding-top:58px;padding-bottom:8px}
+section[id]{scroll-margin-top:72px}
 .sec-head{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;padding:0 0 22px;border-bottom:1px solid var(--line-soft);margin:0 0 30px}
 .sec-num{font:500 11px/1 var(--mono);letter-spacing:.14em;color:var(--gold)}
 .sec-head h2{font-size:clamp(1.4rem,2.4vw,1.8rem)}
@@ -188,7 +189,7 @@ ul,ol,dl{margin:0;padding:0;list-style:none}
   .award{grid-template-columns:1fr;gap:4px}
   .photos{grid-template-columns:1fr 1fr}
   .certs{grid-template-columns:1fr 1fr}
-  .sec{padding:44px 0 6px}
+  .sec{padding-top:44px;padding-bottom:6px}
 }
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -201,7 +202,7 @@ ul,ol,dl{margin:0;padding:0;list-style:none}
   .topbar,.hero-actions,.skip{display:none!important}
   body{font-size:10.5pt}
   .hero{padding:0 0 16pt}
-  .sec{padding:16pt 0 0}
+  .sec{padding-top:16pt;padding-bottom:0}
   .hero-grid{display:block}
   .hero-card{display:grid;grid-template-columns:1fr 1fr;column-gap:18pt;margin-top:10pt}
   .card-media{max-height:150px}
